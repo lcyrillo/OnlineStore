@@ -1,0 +1,61 @@
+## =====================================================================
+## .NET / Visual Studio / C#
+## =====================================================================
+[Bb]in/
+[Oo]bj/
+out/
+[LGs]og/
+[LGs]ogs/
+.vs/
+.vscode/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.mono
+
+# Entity Framework Core / Local AppSettings Overrides
+appsettings.Development.json
+appsettings.Local.json
+*.local.json
+
+# Publicações / Builds locais
+publish/
+*.azurePubxml
+*.azurePubxml.user
+
+## =====================================================================
+## Angular / Node.js / Frontend
+## =====================================================================
+node_modules/
+dist/
+.angular/
+.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+## =====================================================================
+## Docker & Containers
+## =====================================================================
+#.dockerignore
+# docker-compose.override.yml
+
+## =====================================================================
+## Sistema Operacional & IDEs
+## =====================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# JetBrains Rider / ReSharper
+.idea/
+*.sln.iml

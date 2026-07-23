@@ -1,0 +1,25 @@
+# Ignora bin e obj locais para não sujar o build do container
+**/bin/
+**/obj/
+
+# Ignora dependências e builds locais do Angular
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Ignora pastas de controle do Git e IDEs
+.git/
+.github/
+.vs/
+.vscode/
+.idea/
+
+# Ignora logs e arquivos temporários
+**/*.log
+**/*.user
+**/publish/
+
+# Ignora documentação e arquivos auxiliares
+README.md
+*.md
+.gitignore
